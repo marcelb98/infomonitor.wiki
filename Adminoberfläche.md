@@ -1,1 +1,1 @@
-WIP
+Die Adminoberfläche wird aufgerufen, indem an die URL des Infomonitors `/admin` angehängt wird (z.B. `http://example.org/infomonitor/admin`). Die Logindaten wurden in der [Konfigurationsdatei](Konfigurationsdatei) festgelegt.
