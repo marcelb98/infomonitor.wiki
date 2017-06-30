@@ -27,3 +27,7 @@ Auf der linken und rechten Bildschirmhälfte können verschiedene Inhalte eingeb
 Wenn für eine Bildschirmhälfte mehrere Inhalte aktiviert werden, wechselt die Anzeige automatisch zwischen den einzelnen Inhalten. Der Wert `SLIDERTIME` gibt dabei an, wie lange ein einzelner Inhalt eingeblendet wird (in Sekunden).
 
 Der Wert `RELOADCONTENT` gibt an, alle wie viele Sekunden geprüft wird, ob der Inhalt mindestens einer Seite geändert wurde. Ist dies der Fall, wird die Seite des Infomonitors dann aktualisiert.
+
+## Anpassungen für eingebundene HTML-Dateien
+Manche HTML-Dateien, die im Infomonitor angezeigt werden sollen, müssen vorher angepasst werden (z.B. CSS). Dazu dienen Konfigurationsdateien. Mehr dazu [hier](HTML-Konfigurationsdateien).  
+Welche dieser Konfigurationsdateien verwendet werden soll, wird über `INSERT_HTML_CONFIG` festgelegt. Der Wert ist der Name der Konfigurationsdatei ohne die Endung `.php`.
