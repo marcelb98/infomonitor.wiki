@@ -1,4 +1,4 @@
 Manche HTML-Seiten, die als Inhalt in den Infomonitor eingebunden werden, müssen vor der Auslieferung an den Browser bearbeitet werden, da diese sonst. z.B. seitlich scrollen würden. Das trifft v.a. auf HTML-Dateien zu, die von einer anderen Software ausgegeben wurden und mit festen Pixelangaben arbeiten.
 
 Diese Konfigurationsdateien liegen im Verzeichnis `adaptions` und sind grundsätzlich normale PHP-Skripte.  
-Eine dieser Dateien wird dann über die [Konfigurationsdatei] aktiviert, was zu folge hat, dass die enthaltenen Befehle für alle HTML-Dateien ausgeführt werden, die im Infomonitor angezeigt werden.
+Eine dieser Dateien wird dann über die (Konfigurationsdatei)[Konfigurationsdatei] aktiviert, was zu folge hat, dass die enthaltenen Befehle für alle HTML-Dateien ausgeführt werden, die im Infomonitor angezeigt werden.
