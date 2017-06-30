@@ -12,7 +12,7 @@ Der Nutzername und das Passwort für den Admin-Login des Infomonitors werden in 
 Der Titel des Infomonitors wird immer oben links angezeigt. Er wird über `TITLE` festgelegt.
 
 ## Datum
-Oben rechts wird das aktuelle Datum angezeigt. In `DATEFORMAT` kann das Format des Datums festgelegt werden. Das Format entspricht dabei dem der [http://php.net/manual/de/function.date.php](PHP-date-Funktion).
+Oben rechts wird das aktuelle Datum angezeigt. In `DATEFORMAT` kann das Format des Datums festgelegt werden. Das Format entspricht dabei dem der [PHP-date-Funktion](http://php.net/manual/de/function.date.php).
 
 Je nach eingestelltem Format ist eine andere Aktualisierungsrate sinnvoll. Über `DATEINTERVAL` kann deshalb festgelegt werden, alle wie viele Sekunden das aktuelle Datum vom Server abgerufen wird.
 
