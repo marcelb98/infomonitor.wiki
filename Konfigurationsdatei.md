@@ -15,3 +15,15 @@ Der Titel des Infomonitors wird immer oben links angezeigt. Er wird über `TITLE
 Oben rechts wird das aktuelle Datum angezeigt. In `DATEFORMAT` kann das Format des Datums festgelegt werden. Das Format entspricht dabei dem der [http://php.net/manual/de/function.date.php](PHP-date-Funktion).
 
 Je nach eingestelltem Format ist eine andere Aktualisierungsrate sinnvoll. Über `DATEINTERVAL` kann deshalb festgelegt werden, alle wie viele Sekunden das aktuelle Datum vom Server abgerufen wird.
+
+## Ticker
+Am unteren Bildschirmrand befindet sich ein Ticker (Lauftext). Dessen Geschwindigkeit wird über `TICKERSPEED` festgelegt. Die hinterlegte Zahl gibt an, um wie viele Pixel der Text in einer Sekunde verschoben wird.
+
+`TICKERINTERVAL` gibt an, alle wie viele Sekunden der Text des Tickers erneut vom Server abgerufen (also aktualisiert) werden soll.
+
+## Linke und rechte Bildschirmhälfte
+Auf der linken und rechten Bildschirmhälfte können verschiedene Inhalte eingeblendet werden. In dem Array (Auflistung) `$FILETYPES` wird festgelegt, welche Dateiformate dafür angenommen werden. Die Angabe erfolgt über die MIME-Types der Dateitypen. _Es wird empfohlen, diese Dateitypen so zu belassen, da andere Dateitypen in der Anzeige event. nicht implementiert sind._
+
+Wenn für eine Bildschirmhälfte mehrere Inhalte aktiviert werden, wechselt die Anzeige automatisch zwischen den einzelnen Inhalten. Der Wert `SLIDERTIME` gibt dabei an, wie lange ein einzelner Inhalt eingeblendet wird (in Sekunden).
+
+Der Wert `RELOADCONTENT` gibt an, alle wie viele Sekunden geprüft wird, ob der Inhalt mindestens einer Seite geändert wurde. Ist dies der Fall, wird die Seite des Infomonitors dann aktualisiert.
