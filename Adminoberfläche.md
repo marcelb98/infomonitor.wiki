@@ -5,3 +5,9 @@ Der Inhalt des Tickers wird über den Bereich "Infoticker" festgelegt.
 In dem Textfeld wird der Text eingegeben, der als Ticker durchlaufen soll. Dieser Text kann per HTML formatiert werden. Nachdem der Inhalt des Textfeldes geändert wurde, erscheint darunter eine Vorschau des formatierten Textes.  
 Über die Buttons "B", "I", "U" können die HTML-Befehle für fetten, kursiven bzw. unterstrichenen Text eingefügt werden.  
 Der Ticker wird nach einem Klick auf "Speichern" aktualisiert.
+
+## Dateiupload
+Bevor Dateien über den Infomonitor angezeigt werden können, müssen diese hochgeladen werden. Dazu dient der Bereich "Dateien".  
+Über das Formular kann eine neue Datei hochgeladen werden. Soll die Datei überschrieben werden, wenn sie bereits auf dem Server vorhanden ist, muss der entsprechende Haken gesetzt werden.
+
+Unter dem Formular wird eine Liste mit allen hochgeladenen Dateien angezeigt. Über den Link `[L]` kann die entsprechende Datei gelöscht werden.
