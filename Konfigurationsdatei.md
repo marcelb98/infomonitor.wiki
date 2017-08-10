@@ -28,6 +28,11 @@ Wenn für eine Bildschirmhälfte mehrere Inhalte aktiviert werden, wechselt die 
 
 Der Wert `RELOADCONTENT` gibt an, alle wie viele Sekunden geprüft wird, ob der Inhalt mindestens einer Seite geändert wurde. Ist dies der Fall, wird die Seite des Infomonitors dann aktualisiert.
 
+## Nachtmodus
+Der Infobildschirm besitzt einen zeitlich steuerbaren Nachtmodus. Ist der Nachtmodus aktiv, wird der gesamte Bildschirm schwarz geschaltet.  
+Zur Konfiguration des Nachtmodus' gibt es die Werte `NIGHT_START` und `NIGHT_END` in der Konfigurationsdatei. Diese Werte geben die Start- und Endzeit an, innerhalb der der Bildschirm schwarz bleiben soll.  
+Um den Nachtmodus zu deaktivieren, wird für beide Werte 0 eingetragen.
+
 ## Anpassungen für eingebundene HTML-Dateien
 Manche HTML-Dateien, die im Infomonitor angezeigt werden sollen, müssen vorher angepasst werden (z.B. CSS). Dazu dienen Konfigurationsdateien. Mehr dazu [hier](HTML-Konfigurationsdateien).  
 Welche dieser Konfigurationsdateien verwendet werden soll, wird über `INSERT_HTML_CONFIG` festgelegt. Der Wert ist der Name der Konfigurationsdatei ohne die Endung `.php`.
